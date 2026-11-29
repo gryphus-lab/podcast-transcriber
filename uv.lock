@@ -1390,7 +1390,7 @@ wheels = [
 
 [[package]]
 name = "podcast-transcriber"
-version = "0.3.40"
+version = "0.3.41"
 source = { editable = "." }
 dependencies = [
     { name = "fastapi" },
