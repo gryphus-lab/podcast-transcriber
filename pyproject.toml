@@ -21,8 +21,8 @@ dependencies = [
     "matplotlib>=3.11.2",
     "python-dotenv>=1.2.4",
     "rich>=13.7.0",
-    "fastapi>=0.165.0",
-    "uvicorn[standard]>=0.55.0",
+    "fastapi>=0.165.2",
+    "uvicorn[standard]>=0.56.0",
     "python-multipart>=0.0.34",
     # Used at runtime for webhook callback delivery (job_backend / jobs_rq).
     "httpx>=0.29.0",
